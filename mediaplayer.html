@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mediaplayer</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="navLink">Hjem</a>
+            <a href="lister.html" class="navLink">1. Lister</a>
+            <a href="tabeller.html" class="navLink">2. Tabeller</a>
+            <a href="tekster.html" class="navLink">3. Tekster</a>
+            <a href="mediaplayer.html" class="navLink" aria-current="page">4. Mediaplayer</a>
+            <a href="bilder.html" class="navLink">5. Bilder & Figurer</a>
+        </nav>
+    </header>
+
+    <h2>Play da Media!</h2> 
+    <img src="Play.png" alt="" width="15%"> <br>
+
+    <h3>Kate Bush - Stranger Things?</h3>
+    <p>Audioplayer av mp3</p>
+    
+    <audio controls= "controls" id="audio">
+		<source src= "01_-_Running_up_that_hill_A_deal_with_God.mp3" type= "audio/mpeg">
+		Nettleseren støtter ikke avspilling av dette formatet.
+	</audio> <br>
+
+    <h3>Bergen i 8 bit i regn ...</h3>
+
+    <p>Videoplayer av mp4</p>
+
+
+    <video width="640" height="480" controls preload="true" autoplay loop muted>
+		<source src= "Bergen_i_8bit.mp4" type= "video/mp4">
+		Nettleseren støtter ikke avspilling av dette formatet.
+	</video>
+
+    <br>
+
+    <p>Iframe med videoavspilling (YouTube)</p>
+
+
+    <iframe width="300" height="150"
+        src="https://www.youtube.com/embed/tgbNymZ7vqY">
+    </iframe>
+
+    <br>
+
+    <p>Iframe med lasting av html-side</p>
+
+
+    <iframe width="600" height="300"
+            src="lister.html" 
+            frameborder="5" 
+            title="En annen side inni her">
+    </iframe>
+</body>
+</html>

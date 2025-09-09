@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Define a bounce animation */
+        @keyframes bounce {
+        0%, 100% {
+            transform: scale(1);
+        }
+        50% {
+            transform: scale(1.2);
+            color: blue;
+        }
+        }
+    
+    
+        #YTPlay:hover {
+        /* Make the button bounce on hover */
+        animation: bounce 0.5s infinite;
+        }
+    </style>
+
+    <title>Bilder & Figurer</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="navLink">Hjem</a>
+            <a href="lister.html" class="navLink">1. Lister</a>
+            <a href="tabeller.html" class="navLink">2. Tabeller</a>
+            <a href="tekster.html" class="navLink">3. Tekster</a>
+            <a href="mediaplayer.html" class="navLink">4. Mediaplayer</a>
+            <a href="bilder.html" class="navLink" aria-current="page">5. Bilder & Figurer</a>
+        </nav>
+    </header>
+
+    <a href="#hjemover">Gå til bunnen</a>
+    
+    <h1>Bilder og figurer</h1>
+
+    <h2>Oppgave 1</h2>
+    <img src="Coat_of_arms_of_Norway.svg" alt="">
+
+    <h2>Oppgave 2</h2>
+    Click the button to go to the Mediaplayer! <br><br>
+    <a href="mediaplayer.html">
+        <img id="YTPlay" src="Play.png" alt="" width="5%">
+    </a>
+
+    <h2>Oppgave 3</h2>
+    Klikk denne for å gå til liste-siden
+    <figure id="hjemover">
+        <a href="index.html">
+            <img src="NicePng_3d-button.png" alt="Home" width="5%">
+        </a>
+        <figcaption>Bilde av en hjem-knapp</figcaption>
+    </figure>
+</body>
+</html>
